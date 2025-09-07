@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+/* 自訂字體或全域樣式 */
+body {
+  font-family: 'Noto Sans TC', sans-serif;
+}
